@@ -71,12 +71,6 @@ Proyecto académico en equipo de la Universidad Manuela Beltrán (Inteligencia d
   <img src="https://ghstats.dev/api/card?username=julianandresp904-hash&theme=tokyonight&hide_border=true&hide=stars,followers,grade,streak" alt="Estadísticas de GitHub">
 </p>
 
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com/?user=julianandresp904-hash&theme=tokyonight&locale=es&hide_border=true" alt="Racha de contribuciones en GitHub">
-  </a>
-</p>
-
 ---
 
 ## 🎓 Formación
